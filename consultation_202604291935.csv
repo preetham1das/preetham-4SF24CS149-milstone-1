@@ -1,0 +1,6 @@
+"consultation_id","appointment_id","consultation_date","notes"
+1,1,"2026-04-20",routine checkup
+2,2,"2026-04-21",headache issue
+3,3,"2026-04-22",knee pain
+4,4,"2026-04-23",skin allergy
+5,5,"2026-04-24",fever

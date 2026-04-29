@@ -1,0 +1,2 @@
+"patient_id","patient_name","consultation_id","consultation_date","notes","doctor_id","doctor_name","contribution","diagnosis","medicine_name","medicine_price"
+1,john doe,1,"2026-04-20",routine checkup,1,dr. smith,primary,high bp,amlodipine,50
